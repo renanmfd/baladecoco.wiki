@@ -4,3 +4,4 @@ Hand configurations:
 * Footer SSL block need field input, title <none> and class baladecoco-certificate.
 * Topbar logo block need field input, title <none> and class site-name.
 * Quick menu on topbar need title <none>.
+* Create presentation blocks.
