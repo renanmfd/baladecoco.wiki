@@ -5,3 +5,4 @@ Hand configurations:
 * Topbar logo block need field input, title <none> and class site-name.
 * Quick menu on topbar need title <none>.
 * Create presentation blocks.
+* Check user menu for links and permissions.
