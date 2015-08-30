@@ -1,6 +1,6 @@
 Hand configurations:
 
-* Bottom copyright block need field input.
-* Footer SSL need field input.
-* Logo need field input.
-* Quick menu title need to be set to <none>.
+* Bottom copyright block need field inputm title <none> and class copyright 
+* Footer SSL block need field input, title <none> and class baladecoco-certificate.
+* Topbar logo block need field input, title <none> and class site-name.
+* Quick menu on topbar need title <none>.
